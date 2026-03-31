@@ -1,0 +1,184 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>G.E.I.A - Grupo Especial de Investigação Amadora</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <!-- HEADER -->
+    <header class="header">
+        <div class="container">
+            <div class="header-content">
+                <div class="logo-section">
+                    <img src="geia.png" alt="G.E.I.A Logo" class="logo" id="logo-placeholder">
+                    <div class="logo-text">
+                        <h1>G.E.I.A</h1>
+                        <p>Grupo Especial de Investigação Amadora</p>
+                    </div>
+                </div>
+                <nav class="nav">
+                    <a href="#sobre" class="nav-link">Sobre</a>
+                    <a href="#enviar" class="nav-link">Enviar Caso</a>
+                    <a href="#contato" class="nav-link">Contato</a>
+                </nav>
+            </div>
+        </div>
+    </header>
+
+    <!-- SECTION SOBRE -->
+    <section id="sobre" class="section-sobre">
+        <div class="container">
+            <div class="about-content">
+                <h2 class="section-title">Sobre a G.E.I.A</h2>
+                <div class="about-grid">
+                    <div class="about-card">
+                        <div class="about-icon">🔍</div>
+                        <h3>Equipe Autônoma</h3>
+                        <p>Somos uma equipe independente e autônoma, dedicada a investigações especializadas sem vínculo institucional, garantindo imparcialidade e liberdade de ação.</p>
+                    </div>
+                    <div class="about-card">
+                        <div class="about-icon">🌐</div>
+                        <h3>Investigação Digital</h3>
+                        <p>Especialistas em investigação a distância, utilizando ferramentas de análise dentro e fora da internet para alcançar resultados precisos e confiáveis.</p>
+                    </div>
+                    <div class="about-card">
+                        <div class="about-icon">💼</div>
+                        <h3>Serviço Amador Profissional</h3>
+                        <p>Atuamos como uma agência amadora oferecendo suporte gratuito e de qualidade, com dedicação e comprometimento com cada caso que recebemos.</p>
+                    </div>
+                </div>
+                <div class="about-mission">
+                    <h3>Nossa Missão</h3>
+                    <p>Fornecer investigação especializada, gratuita e acessível, ajudando pessoas que necessitam de assistência seja dentro ou fora do ambiente digital. Acreditamos em justiça, transparência e na força da investigação colaborativa.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- SECTION ENVIAR CASO -->
+    <section id="enviar" class="section-enviar">
+        <div class="container">
+            <h2 class="section-title">Enviar um Caso</h2>
+            <p class="section-subtitle">Preencha o formulário abaixo com os detalhes do seu caso. Analisaremos com dedicação e sigilo.</p>
+            
+            <form class="form-container" id="formCaso">
+                <div class="form-row">
+                    <div class="form-group">
+                        <label for="nomeCaso">Nome do Caso *</label>
+                        <input type="text" id="nomeCaso" name="nomeCaso" required placeholder="Título do caso">
+                    </div>
+                    <div class="form-group">
+                        <label for="localidade">Local (Cidade) *</label>
+                        <input type="text" id="localidade" name="localidade" required placeholder="Ex: São Paulo, SP">
+                    </div>
+                </div>
+
+                <div class="form-row">
+                    <div class="form-group">
+                        <label for="email">E-mail de Contato *</label>
+                        <input type="email" id="email" name="email" required placeholder="seu@email.com">
+                    </div>
+                    <div class="form-group">
+                        <label for="telefone">Telefone (Opcional)</label>
+                        <input type="tel" id="telefone" name="telefone" placeholder="(00) 00000-0000">
+                    </div>
+                </div>
+
+                <div class="form-group full-width">
+                    <label for="descricao">Descrição do Caso *</label>
+                    <textarea id="descricao" name="descricao" required placeholder="Descreva os detalhes do seu caso..." rows="6"></textarea>
+                </div>
+
+                <div class="form-group full-width">
+                    <label for="informacoes">Informações Importantes Adicionais *</label>
+                    <textarea id="informacoes" name="informacoes" required placeholder="Informações adicionais que possam ser relevantes para a investigação..." rows="4"></textarea>
+                </div>
+
+                <div class="form-group full-width">
+                    <label for="ajuda">Tipo de Ajuda Necessária *</label>
+                    <select id="ajuda" name="ajuda" required>
+                        <option value="">Selecione uma opção</option>
+                        <option value="localizacao">Localização de Pessoa</option>
+                        <option value="verificacao">Verificação de Informações</option>
+                        <option value="investigacao-digital">Investigação Digital</option>
+                        <option value="rastreamento">Rastreamento Online</option>
+                        <option value="outro">Outro - Descrever nos detalhes</option>
+                    </select>
+                </div>
+
+                <div class="form-group full-width">
+                    <label for="fotos">Fotos/Documentos (Opcional)</label>
+                    <div class="file-upload">
+                        <input type="file" id="fotos" name="fotos" multiple accept="image/*,.pdf">
+                        <span class="file-label">Clique para selecionar arquivos ou arraste aqui</span>
+                        <div class="file-list" id="fileList"></div>
+                    </div>
+                </div>
+
+                <div class="form-actions">
+                    <button type="submit" class="btn btn-primary">Enviar Caso</button>
+                    <button type="reset" class="btn btn-secondary">Limpar Formulário</button>
+                </div>
+
+                <div class="form-status" id="formStatus"></div>
+            </form>
+        </div>
+    </section>
+
+    <!-- SECTION CONTATO -->
+    <section id="contato" class="section-contato">
+        <div class="container">
+            <h2 class="section-title">Contato</h2>
+            <div class="contact-content">
+                <div class="contact-info">
+                    <h3>Entre em Contato</h3>
+                    <p>Para dúvidas ou informações adicionais, use os canais abaixo:</p>
+                    <div class="contact-item">
+                        <span class="contact-icon">📧</span>
+                        <div>
+                            <h4>E-mail</h4>
+                            <p>contato@geia.org</p>
+                        </div>
+                    </div>
+                    <div class="contact-item">
+                        <span class="contact-icon">🔒</span>
+                        <div>
+                            <h4>Sigilo</h4>
+                            <p>Todos os casos são tratados com total confidencialidade e sigilo.</p>
+                        </div>
+                    </div>
+                </div>
+                <div class="contact-note">
+                    <h3>Aviso Importante</h3>
+                    <p>G.E.I.A é uma agência amadora sem fins lucrativos. Nossas investigações são realizadas dentro dos limites legais e éticos. Para casos que envolvam crimes, recomendamos também contactar as autoridades competentes.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- FOOTER -->
+    <footer class="footer">
+        <div class="container">
+            <p>&copy; 2024 G.E.I.A - Grupo Especial de Investigação Amadora. Todos os direitos reservados.</p>
+        </div>
+    </footer>
+
+    <!-- LOADING MODAL -->
+    <div class="modal" id="loadingModal">
+        <div class="modal-content">
+            <div class="spinner"></div>
+            <p>Enviando seu caso...</p>
+        </div>
+    </div>
+
+    <!-- Script Firebase -->
+    <script src="https://www.gstatic.com/firebasejs/10.7.0/firebase-app.js"></script>
+    <script src="https://www.gstatic.com/firebasejs/10.7.0/firebase-database.js"></script>
+    
+    <!-- Scripts -->
+    <script src="config.js"></script>
+    <script src="main.js"></script>
+</body>
+</html>
